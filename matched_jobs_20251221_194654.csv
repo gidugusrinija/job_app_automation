@@ -1,0 +1,491 @@
+title,company,location,description,url,source,match_score
+Senior Python AI Engineer,Proxify AB,,"The Role:
+
+We are looking for a Senior Python AI Engineer to join our fast-growing Network, who will design and develop backend systems and APIs for AI-powered applications. You will play a key role in designing and building scalable backend systems and APIs, collaborating closely with cross-functional teams to shape the future of data-driven products across various platforms.
+
+What we are looking for:
+• Strong proficiency in Python (5+ years), including modern frameworks (FastAPI, Flask, or Django).
+• Deep learning frameworks (PyTorch, TensorFlow) for custom modeling beyond LLM APIs.
+• Experience with large language models (LLMs) such as GPT, Gemini, LLaMA, or similar.
+• Experience with prototyping tools: Streamlit, Gradio
+• Solid experience designing RESTful APIs and microservice architectures.
+• Strong backend development expertise, including databases (SQL/NoSQL).
+• Experience with version control (Git) and CI/CD workflows.
+• Hands-on experience with containerization (Docker, ideally Kubernetes).
+• Familiarity with cloud platforms (AWS, Azure, or GCP) is a plus.
+• Understanding of security best practices for handling sensitive data.
+• Strong problem-solving skills to address complex challenges and performance bottlenecks.
+• Excellent technical communication skills to collaborate effectively across teams and explain technical concepts to non-technical stakeholders.
+• Ability to work independently while aligning with broader team goals.
+• Intermediate-advanced English level.
+• Time zone: CET (+/- 3 hours). We are unable to consider applications from candidates in other time zones.
+
+AI/ML & LLM Ecosystem:
+• LLM orchestration frameworks: LangChain, LangGraph, LlamaIndex.
+• Retrieval-Augmented Generation (RAG) pipeline design.
+• Experience with vector databases (Pinecone, Weaviate, Milvus, Chroma, FAISS).
+• Hands-on with LLMs & APIs: OpenAI (GPT-5/5-mini), Anthropic Claude, Google Gemini, Meta Llama, Mistral.
+• Familiarity with AWS Bedrock for accessing and deploying foundation models.
+• Prompt engineering and structured output design (JSON mode, function calling).
+• Model fine-tuning (LoRA, QLoRA) and evaluation frameworks (DeepEval, Ragas).
+
+Responsibilities:
+• Design and develop backend systems and APIs for AI-powered applications.
+• Build and optimize LLM-based workflows, including chatbots, copilots, and automation tools.
+• Implement RAG architectures using vector databases and document pipelines.
+• Integrate and orchestrate cloud-hosted foundation models (AWS Bedrock, OpenAI, Anthropic, Google Gemini, Meta Llama, Mistral).
+• Collaborate cross-functionally with data scientists, product managers, and frontend developers to deliver end-to-end AI products.
+• Ensure performance, scalability, and cost optimization of AI solutions in production environments.
+• Monitor, evaluate, and continuously improve deployed AI systems.
+
+What we offer:
+
+Get paid, not played
+
+No more unreliable clients. Enjoy on-time monthly payments with flexible withdrawal options.
+
+Predictable project hours
+
+Enjoy a harmonious work-life balance with consistent 8-hour working days with clients.
+
+Flex days, so you can recharge
+
+Enjoy up to 24 flex days off per year without losing pay, for full-time positions found through Proxify.
+
+Career-accelerating positions at cutting-edge companies
+
+Discover exclusive long-term remote positions at the world's most exciting companies.
+
+Hand-picked opportunities, just for you
+
+Skip the typical recruitment roadblocks and biases with personally matched positions.
+
+One seamless process, multiple opportunities
+
+A one-time contracting process for endless opportunities, with no extra assessments.
+
+Compensation
+
+Enjoy the same pay, every month with positions landed through Proxify.",https://weworkremotely.com/remote-jobs/proxify-ab-senior-python-ai-engineer-1?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,google_jobs,0.778104305267334
+Senior Backend Developer (Python),Proxify AB,,"The Role:
+
+We are looking for a Senior Python Developer for one of our clients. You are a perfect candidate if you are growth-oriented, you love what you do, and you enjoy working on new ideas to develop exciting products.
+
+What we are looking for:
+• 5+ years of experience building products with Python and Django.
+• High proficiency in SQL with experience using databases like PostgreSQL.
+• Experience scaling cloud infrastructures with Docker or Kubernetes is a plus.
+• Experience managing cloud infrastructures, specifically AWS or GCP.
+• You follow the best practices and conventions.
+• Relevant experience in CI/CD and related tools.
+• Ability to work with minimal supervision.
+• Intermediate-advanced English level.
+• You can communicate well with both technical and non-technical clients.
+• Time zone: CET (+/- 3 hours). We are unable to consider applications from candidates in other time zones.
+
+Responsibilities:
+• Ability to build libraries and frameworks of reusable efficient code.
+• Competence in designing and implementing low-latency, stable and performing applications.
+• Capacity to effectively collaborate with other team members and stakeholders remotely.
+• Ability to implement data protection systems.
+• Competence in data storage solutions.
+
+What we offer:
+
+Get paid, not played
+
+No more unreliable clients. Enjoy on-time monthly payments with flexible withdrawal options.
+
+Predictable project hours
+
+Enjoy a harmonious work-life balance with consistent 8-hour working days with clients.
+
+Flex days, so you can recharge
+
+Enjoy up to 24 flex days off per year without losing pay, for full-time positions found through Proxify.
+
+Career-accelerating positions at cutting-edge companies
+
+Discover exclusive long-term remote positions at the world's most exciting companies.
+
+Hand-picked opportunities just for you
+
+Skip the typical recruitment roadblocks and biases with personally matched positions.
+
+One seamless process, multiple opportunities
+
+A one-time contracting process for endless opportunities, with no extra assessments.
+
+Compensation
+
+Enjoy the same pay, every month with positions landed through Proxify.",https://weworkremotely.com/remote-jobs/proxify-ab-senior-backend-developer-python-5?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,google_jobs,0.7249358892440796
+Python Developer (US Only),"Lincoln Freedom Group, LLC",,"Lincoln Freedom Group, LLC is hiring a Python Developer on behalf of a growing client expanding into multiple new markets. This is a long term full-time 1099 contract role (40 hours/week) for someone who can take well-defined stories and deliver clean, reliable code.
+
+What You'll Do: You'll work from Jira tickets with clear acceptance criteria, building and maintaining network-focused applications, so telecom/networking context is helpful but not mandatory. This role emphasizes independence - you'll own your stories from pickup to completion, with senior developer support available when needed. Code quality matters more than raw velocity.
+
+The Tech Stack:
+• Python (Django, FastAPI)
+• SQLAlchemy
+• REST/SOAP API clients
+• Kafka
+• PostgreSQL and other standard infrastructure
+
+The Environment: The team is collaborative but self-directed. Management is hands-off, trusting developers to manage their work. You'll be joining a team that's building out formal QA processes, so attention to detail and clean code practices are valued.
+
+What We're Looking For:
+• Professional Python development experience
+• Ability to work independently and own stories end-to-end
+• Django or FastAPI experience
+• Comfort working with APIs and data systems
+• Networking or telecom background is a plus
+• Strong communication skills for a collaborative remote environment
+
+Compensation: Rate is negotiable based on experience. Submit your proposed rate with your application.
+
+To Apply: Send your resume to jobs@lincolnfreedomgroup.com. Please include a cover letter explaining why you're interested in this specific role and what qualities would make you a strong fit.",https://weworkremotely.com/remote-jobs/lincoln-freedom-group-llc-python-developer-us-only?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,google_jobs,0.6893914937973022
+Backend Python Developer (AI Focus),Dotnitron Technologies,India (+1 other),"At Dotnitron, we're seeking a Backend Python Developer with specific experience in AI technologies and startup environments. This is a demanding position that requires dedication and proven expertise.
+
+Must-Have Requirements:
+• Demonstrable proficiency with FastAPI in production environments.
+• Hands-on experience implementing RAG (Retrieval-Augmented Generation) models.
+• Direct experience with Langchain and OpenAI API integrations.
+• Strong version control skills with Git.
+• Experience with containerization (Docker).
+• Proven track record of meeting tight deadlines.
+
+Responsibilities:
+• Lead backend development using Python and FastAPI for AI-driven applications.
+• Design and implement RAG-based solutions for production environments.
+• Integrate and optimize AI models using Langchain and OpenAI.
+• Maintain high-quality code through comprehensive testing and documentation.
+• Participate in daily standups and weekly sprint planning.
+• Handle on-call duties as needed.
+
+Work Schedule:
+• 5 days per week (Monday-Friday)
+• Full-time commitment required
+• Remote work with mandatory overlap during core business hours
+
+Not Suitable For:
+• Developers without startup experience
+• Developers without practical RAG implementation experience
+• Those still learning FastAPI or Python basics
+
+Additional Information:
+• Remote position with required availability during business hours.
+• Fast-paced environment requiring quick learning and adaptation.
+• No training period - must be able to contribute immediately.",https://wellfound.com/jobs/2864074-backend-python-developer-ai-focus?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,google_jobs,0.6813164949417114
+Associate Lead AI Engineer - Architecture,IND002 Thomson Reuters International Services Private Limited,"Bengaluru, Karnataka, India","We are seeking a talented technologist for the role of Associate Lead AI Engineer Architecture to join Platform Engineering team in Thomson Reuters and play a crucial role in designing, developing, and maintaining robust cloud and AI based solutions About The Role: Design, Develop and deploy enterprise grade distributed, cloud-native and AI systems in Public Clouds like AWS, Azure and GCP. Well Versed with Skills like C# or Golang with Kubernetes Proficient in Programming languages like C#, Go, Python. Get to work on containers, container orchestration technologies (Kubernetes, Docker), OpenSearch, Vector Stores, building data pipelines, messaging, scalable streaming services, RAG-based architectures, Generative AI Models, API Management Services like Google APIGEE, Azure APIM. Facilitate collaboration and communication across business lines, technology Work with Engineering team members to implement and deploy generative AI systems into production. Develop and implement best practices for managing CI/CD in Containerized Applications. Stay up to date on the latest research and developments in generative AI and apply new knowledge to our work. Collaborate with other engineers, Architects, and product managers to develop. About You: knowledge is foundational to this role. With that said, we need to add a bit of Cloud echo system around AI/ML. Include Developer proficiency & real-time Exposure/expertise to/with CI/CD best practices. Exposure to LLMs in AWS Bedrock, Azure AI Foundry, GCP Vertex AI #LI-AD2 What’s in it For You? Hybrid Work Model: We’ve adopted a flexible hybrid working environment (2-3 days a week in the office depending on the role) for our office-based roles while delivering a seamless experience that is digitally and physically connected. Flexibility & Work-Life Balance: Flex My Way is a set of supportive workplace policies designed to help manage personal and professional responsibilities, whether caring for family, giving back to the community, or finding time to refresh and reset. This builds upon our flexible work arrangements, including work from anywhere for up to 8 weeks per year, empowering employees to achieve a better work-life balance. Career Development and Growth: By fostering a culture of continuous learning and skill development, we prepare our talent to tackle tomorrow’s challenges and deliver real-world solutions. Our Grow My Way programming and skills-first approach ensures you have the tools and knowledge to grow, lead, and thrive in an AI-enabled future. Industry Competitive Benefits: We offer comprehensive benefit plans to include flexible vacation, two company-wide Mental Health Days off, access to the Headspace app, retirement savings, tuition reimbursement, employee incentive programs, and resources for mental, physical, and financial wellbeing. Culture: Globally recognized, award-winning reputation for inclusion and belonging, flexibility, work-life balance, and more. We live by our values: Obsess over our Customers, Compete to Win, Challenge (Y)our Thinking, Act Fast / Learn Fast, and Stronger Together. Social Impact: Make an impact in your community with our Social Impact Institute. We offer employees two paid volunteer days off annually and opportunities to get involved with pro-bono consulting projects and Environmental, Social, and Governance (ESG) initiatives. Making a Real-World Impact: We are one of the few companies globally that helps its customers pursue justice, truth, and transparency. Together, with the professionals and institutions we serve, we help uphold the rule of law, turn the wheels of commerce, catch bad actors, report the facts, and provide trusted, unbiased information to people all over the world. About Us Thomson Reuters informs the way forward by bringing together the trusted content and technology that people and organizations need to make the right decisions. We serve professionals across legal, tax, accounting, compliance, government, and media. Our products combine highly specialized software and insights to empower professionals with the data, intelligence, and solutions needed to make informed decisions, and to help institutions in their pursuit of justice, truth, and transparency. Reuters, part of Thomson Reuters, is a world leading provider of trusted journalism and news. We are powered by the talents of 26,000 employees across more than 70 countries, where everyone has a chance to contribute and grow professionally in flexible work environments. At a time when objectivity, accuracy, fairness, and transparency are under attack, we consider it our duty to pursue them. Sound exciting? Join us and help shape the industries that move society forward. As a global business, we rely on the unique backgrounds, perspectives, and experiences of all employees to deliver on our business goals. To ensure we can do that, we seek talented, qualified employees in all our operations around the world regardless of race, color, sex/gender, including pregnancy, gender identity and expression, national origin, religion, sexual orientation, disability, age, marital status, citizen status, veteran status, or any other protected classification under applicable law. Thomson Reuters is proud to be an Equal Employment Opportunity Employer providing a drug-free workplace. We also make reasonable accommodations for qualified individuals with disabilities and for sincerely held religious beliefs in accordance with applicable law. More information on requesting an accommodation here. Learn more on how to protect yourself from fraudulent job postings here. More information about Thomson Reuters can be found on thomsonreuters.com. At Thomson Reuters, we’re not riding the AI wave — we’re reshaping the future of professional work across law, tax, compliance, and journalism. Here, you will collaborate with smart, ambitious people who thrive on solving complex problems, delivering market-leading solutions, and innovating with curiosity and care. Learn more about a career with us 📖 Our employer story 🔍 Inside Thomson Reuters blog 🏆 Awards and recognition 🤝 Our values Future-ready careers Our focus on a skills-first approach ensures you’ll have the tools and knowledge to grow, lead, and thrive in an AI-enabled future.",https://thomsonreuters.wd5.myworkdayjobs.com/en-US/External_Career_Site/job/Associate-Lead-AI-Engineer---Architecture_JREQ189430?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,google_jobs,0.5650637745857239
+"Freelance Coding Instructor - Teach Python, Java, or C++ Remotely",Houston Skilled Consultancy,India,"Job Summary
+
+Houston Skilled Consultancy is seeking passionate and skilled Freelance Coding Instructors to teach Python, Java, or C++ to students and professionals across the globe. This is a fully remote opportunity, ideal for tech educators who enjoy the flexibility of freelance work and thrive on inspiring others to learn programming. You will deliver live virtual sessions, develop engaging content, and help learners master the fundamentals and advanced concepts in programming languages.
+Key Responsibilities
+• *
+
+Conduct live, interactive online coding classes in Python, Java, or C++
+• *
+
+Design, prepare, and update curriculum and course materials
+• *
+
+Customize teaching methods to suit diverse learner backgrounds and skill levels
+• *
+
+Provide timely feedback, guidance, and support to students
+• *
+
+Create hands-on coding exercises, projects, and assessments
+• *
+
+Track student progress and adjust instruction based on learning outcomes
+• *
+
+Collaborate with the academic team to ensure consistent quality of instruction
+• *
+
+Stay current with trends in programming, teaching tools, and industry demands
+• Required Skills and Qualifications
+• *
+
+Proficiency in at least one of the following programming languages: Python, Java, or C++
+• *
+
+Strong command of data structures, algorithms, object-oriented programming, and debugging
+• *
+
+Prior teaching, training, or mentoring experience (formal or informal)
+• *
+
+Excellent communication and presentation skills
+• *
+
+Ability to simplify complex technical concepts
+• *
+
+Comfortable with using online teaching platforms such as Zoom, Google Meet, or Microsoft Teams
+• *
+
+Self-motivated and dependable with excellent time management
+• Experience
+• *
+
+Minimum 1–3 years of experience in software development or technical training
+• *
+
+Prior experience in online instruction or e-learning is highly preferred
+• *
+
+Experience working with international or diverse student groups is a plus
+• Working Hours
+• *
+
+Flexible scheduling based on availability and course demand
+• *
+
+Sessions may be scheduled on weekdays, weekends, or evenings depending on learner needs
+• *
+
+A typical instructor commitment ranges from 6 to 15 hours per week, but may vary
+• Knowledge, Skills, and Abilities
+• *
+
+In-depth knowledge of coding best practices and programming paradigms
+• *
+
+Strong problem-solving abilities and logical thinking
+• *
+
+Ability to engage learners in a virtual environment
+• *
+
+Adaptability to new tools and platforms for online teaching
+• *
+
+Empathy, patience, and cultural sensitivity
+• Benefits
+• *
+
+Work remotely from anywhere in the world
+• *
+
+Competitive freelance compensation
+• *
+
+Flexible schedule that fits your lifestyle
+• *
+
+Opportunity to impact learners globally
+• *
+
+Access to teaching resources and ongoing support from our academic team
+• *
+
+Build your professional brand in the ed-tech space
+• *
+
+Certificate of engagement or performance-based recognition
+• Why Join Houston Skilled Consultancy?
+
+At Houston Skilled Consultancy, we believe in bridging the gap between talent and opportunity. By joining us, you become part of a mission to empower learners with job-ready coding skills. We value our educators as partners and provide them with autonomy, support, and a platform to showcase their expertise. Whether you are a seasoned instructor or a developer passionate about teaching, this is your chance to make a meaningful difference—one student at a time.
+How to Apply
+
+Interested candidates are invited to submit the following:
+• *
+
+An updated resume/CV
+• *
+
+A short video or written statement describing your teaching style and language expertise
+• *
+
+Links to any teaching portfolios, GitHub repositories, or online classes you have conducted (if available)
+• Send your application to us with the subject line: Application – Freelance Coding Instructor",https://theelitejob.com/job/15243/freelance-coding-instructor-teach-python-java-or-c-remotely?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,google_jobs,0.5031478404998779
+Remote Freelance Chemistry AI Trainer; Python,Mindrift,Singapore,"Position: Remote Freelance Chemistry AI Trainer (Python)
+A leading AI consultancy is seeking a Freelance Chemistry Expert with Python skills to assist with advanced AI projects. This role involves generating challenging prompts, scoring AI responses, and applying your Chemistry expertise to enhance AI capabilities. Candidates must have a relevant degree, at least three years of experience in Chemistry, and proficient in Python. Work is remote and part-time, catering to your academic or professional commitments, with rates up to $36/hour based on expertise.
+#J-18808-Ljbffr",https://www.learn4good.com/jobs/online_remote/software_development/4710729382/e/?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,google_jobs,0.48279595375061035
+Python Mid Senior Engineer Django REST FastAPI at awesome SaaS,"Lead Sherpa, Inc.",,"Position: Python Mid Senior Engineer Django REST FastAPI at awesome SaaS
+
+Compensation: $90,000 – $160,000
+
+Location: Remote
+
+Accolades: Best in Biz Silver Award – Fastest Growing Company in USA (under 99 employees)
+
+Web: www.LeadSherpa.com
+
+Who is Lead Sherpa?
+
+Company Core Values: Respect, Integrity, Drive, Innovation
+
+Our MISSION is to empower real estate professionals and help guide them to success. Our VISION is to create the most powerful lead and data management technology suite in the real estate industry, and we are well on our way.
+
+Lead Sherpa’s office is located in Denver, Colorado, however, we are also a fully remote team strategically positioned across the Western Hemisphere and operating with a high level of autonomy and trust. Our focus is on creating a dynamic, positive, and supportive work environment where our team members can grow and thrive.
+
+Schedules are flexible as long as deadlines are hit. Our team takes full ownership of every project—not only do they work well independently without supervision, but they also work well within the team ecosystem. Our company culture cultivates a feeling of camaraderie and a sense of belonging and direction. Every team member knows exactly what our targets are, where we are going, and how we will get there.
+
+Team members enjoy company-sponsored health care, a flexible time-off policy, and are eligible for a 401(k) retirement plan with generous company matching contributions. We take ownership of our roles and we are treated with respect, creating an ideal work environment for everyone to thrive. The team is always supported with the necessary resources and training to accomplish their goals and grow professionally.
+
+We are always searching for more A-Players to join our team. If Lead Sherpa sounds like the place for you to put your drive and skills to good use, please let us know.
+
+Position Details: Back-end Developer
+
+Responsibilities:
+
+Lead Sherpa is looking for mid-and senior-level engineers to join our engineering team with specific experience in Django, REST Framework, and other python-based web frameworks implementing industry best practices. Experience with analogous technologies (e.g. MVC . NET, Spring, Rails) will be considered as long as command of python and web principles are strong. New services are being built as microservices and using newer frameworks like FastAPI and dataclasses, as well as potentially Golang for higher performance applications. Data normalization across synchronous and asynchronous systems is essential, with JSON Schema, OpenAPI, and related technologies being leveraged to that end. Experience with containers is essential, and experience with container orchestration is preferred.
+• Maintain current project standards and offer suggestions for future improvement.
+• Build out new features using our existing stack as well as emerging technologies.
+• Strong focus on building out well-documented, tested, resilient code to improve agility/stability of our products
+• Be a good communicator and express your concerns or need for elaboration on requirements
+
+Requirements:
+• 3+ years of experience working with Django and Django REST Framework
+• 3+ years of experience working with RESTful APIs
+• 3+ years of working with Celery, Prefect, or other task management tools
+• 1+ years of experience implementing asynchronous systems using WebSockets and other message queuing and/or pub/sub-technologies
+• 1+ years of experience building 12-factor applications, container images, and orchestrating a stack in both development and deployment environments
+• PostgreSQL, Elasticsearch, Redis, and RabbitMQ experience preferred
+• Strong preference for and experience with object-oriented programming
+• Believer in DRY principles
+• Experience with auto-generated documentation
+• Experience with building an oauth2 service for outside applications
+• Comfortable working with many 3rd party services
+• A strong desire for continuous improvement and taking great pride in what you build
+• Attention to detail and desire to build out clean and beautiful code that future developers will enjoy
+
+Benefits:
+
+US Team Members
+• Company-sponsored health insurance, vision, and dental
+• 401(k) with company match
+
+International Team Members
+• Company contribution to health insurance expenses, as needed
+
+All Team Members
+• Fully remote and flexible schedule
+• Flexible and generous PTO policy
+• $2,000 home office/hardware gift – equipment is yours to keep!
+• Individualized paid coaching/growth training",https://up2staff.com/python-mid-engineer-django-rest-fastapi-at-awesome-saas?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,google_jobs,0.45085620880126953
+Senior AI/Python & LLM Engineer,Lemon.io,,"Are you a talented Senior Engineer looking for a remote job that lets you show your skills and get decent compensation? Look no further than Lemon.io — the marketplace that connects you with hand-picked startups in the US and Europe.
+
+What we offer:
+• The rate depends on your skills and experience. We've already paid out over $11M to our engineers.
+• No more hunting for clients or negotiating rates — let us handle the business side of things so you can focus on what you do best.
+• We'll manually find the best project for you according to your skills and preferences.
+• Choose a schedule that works best for you. It’s possible to communicate async or minimally overlap within team working hours.
+• We respect your seniority so you can expect no micromanagement or screen trackers.
+• Communicate directly with the clients. Most of them have technical backgrounds. Sounds good, yeah?
+• We will support you from the time you submit the application throughout all cooperation stages.
+• Most of our projects involve working in a fast-paced startup environment. We hope you like it as much as we do.
+• Through our community, we will connect you with the best developers from more than 50 countries.
+
+We are seeking a few specialists in AI/Data: AI Engineers, Data Engineers, Python & LLM Engineers, MLOps Engineers, Data Analysts, and Data Scientists. Below are the requirements for some roles:
+
+Requirements – Python & LLM Engineers:
+• At least 5 years of experience with Python is a must;
+• 2+ years of experience with LLMs;
+• Experience with GCP, AWS, or Azure is mandatory;
+
+Requirements – AI Engineers:
+• 3+ years of commercial experience applying AI to practical technology solutions;
+• At least 3 years of experience with Python is a must; experience with other programming languages commonly used in AI is a plus;
+• Experience with AWS, GCP, or Azure is required;
+• Experience with large language models (LLMs) is mandatory.
+
+Requirements - MLOps Engineer:
+• 4+ years of commercial experience in Machine Learning
+• 2+ years of experience in an MLOps Engineer role or similar DevOps roles focused on machine learning systems
+• 3+ years of experience with Python is a must
+• Strong expertise in cloud computing, specifically AWS/GCP/Microsoft Azure
+• Strong technical skills: as a Senior Engineer, you are expected to be able to create projects from scratch and have a deep understanding of application architecture.
+• Clear and effective communication in English — advanced ability to discuss business tasks, justify decisions, and communicate issues. Good self-presentation is also essential for upcoming client calls.
+• Strong self-organizational skills — ability to work full-time remotely with no supervision.
+• Reliability — we want to trust you and expect that you won’t let us and the client down.
+• Adaptability and Flexibility — the ability to onboard the project promptly after accepting it and start delivering results quickly.
+
+Sounds good for you? Apply now and join the Lemon.io community!
+
+NOT YOUR TECH STACK?
+
+We have multiple projects available for Senior Developers. If you have 4+ years of commercial software development experience and are proficient in any of the following areas: React & Node, React & Python, Rust, Shopify & JavaScript, Node & Python, WordPress, Unreal Engine, PHP & Vue, Svelte & TypeScript, Svelte & Node, Svelte & Python, React Native & Node, PHP & React, Blockchain, PHP & Angular, Node & Vue.js, Golang, Unity or DevOps — we’d be happy to connect and match you with a suitable project.
+
+If your experience matches our requirements, be ready for the next steps:
+• VideoAsk — watch a short video about our startup, up to 10 minutes
+• Complete your profile on our website
+• 30-minute screening call
+• Technical interview
+• Feedback
+• Magic Box (we are looking for the best project for you).
+
+P.S. We work with developers from 50+ countries in different regions: Europe, LATAM, the U.S., Asia (Philippines, Indonesia), Oceania (Australia, New Zealand, Papua New Guinea), Canada, and the UK. However, we have some exceptions.
+
+At the moment, we don’t have a legal basis to accept applicants from the following countries:
+• European: Iceland, Liechtenstein, Kosovo, Belarus, Russia, and Serbia.
+• Latin America: Cuba and Nicaragua
+• Most Asian countries and Africa.
+
+We expand and shorten the list of exemptions regularly.
+
+Do you represent a company with engineers who match the description and want to collaborate with us through staff augmentation? Then register here.",https://www.workingnomads.com/jobs/senior-aipython-llm-engineer-lemonio?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,google_jobs,0.3783189654350281
+Lead Software Engineer II – Java & Python,Best Egg,,"Best Egg is a market-leading, tech-enabled financial platform helping people build financial confidence through a variety of installment lending solutions and financial health tools. We aim to help customers make smart financial decisions and stay on track, so they can be money confident no matter what life throws at them.
+
+We offer top-tier benefits and growth opportunities in a culture built on our core values:
+• Put People First – We foster an inclusive, flexible, and fun workplace.
+• Create Clarity – Open communication drives trust and results.
+• Get Things Done – We focus, prioritize, and deliver with excellence.
+• Deliver with Heart – We lead with kindness, humility, and strong teamwork.
+• Listen to Our Customers – Their needs drive our innovation.
+
+Barclays has entered into an agreement to acquire Best Egg with closing expected to take place in Q2 2026. This acquisition will give us the resources and capital to continue on our mission and drive our strategy forward. With an aligned culture, lower cost of funds, and increased employee growth opportunities across a global brand, we are excited about the future of the Best Egg brand under the Barclays umbrella.
+
+We are looking for collaborative, innovative team players who like to solve problems. There will also be immense opportunities for those willing to dive in. If you're inspired by growth and want to make a real difference, Best Egg is the place for you.
+
+We’re proud to be an equal opportunity employer committed to building a diverse, inclusive team.
+
+The Lead Software Engineer II plays an important role in building and enhancing engineering solutions across the organization. This role focuses on designing and delivering reliable, high-quality software while contributing to technical discussions, improving engineering practices, and supporting team execution. You will work closely with senior engineers and architects to implement scalable, secure, and maintainable systems.
+Technical Delivery & Engineering Excellence
+• Design, develop, and deliver high-quality software iteratively and incrementally.
+• Take ownership of key components and services—from hands-on coding to deployment and monitoring.
+• Participate in technical design discussions and contribute architectural insights, working with senior leaders to shape solutions.
+• Ensure software follows modern engineering practices, including clean code, testing, automation, and cloud-native patterns.
+• Support continuous improvement in code quality, reliability, performance, and developer experience.
+• Translate business requirements into clear technical tasks and help validate assumptions and approaches.
+Cloud Engineering & Operational Support
+• Build and enhance distributed, event-driven, and cloud-native solutions in AWS.
+• Apply cloud best practices—security, cost awareness, performance, and operational efficiency—under guidance of senior engineers.
+• Contribute to observability through metrics, logging, tracing, dashboards, and alerts.
+• Assist in performance tuning, resiliency improvements, and troubleshooting production issues to ensure system stability.
+Team Collaboration & Mentorship
+• Mentor and support junior engineers through pairing, code reviews, and knowledge sharing.
+• Collaborate effectively with Product, Architecture, InfoSec, and DevOps to deliver well-aligned solutions.
+• Contribute to a culture of learning, curiosity, and continuous improvement within the engineering team.
+In the First 90 Days:
+• Take ownership of core components or services.
+• Deliver high-quality, production-ready code and contribute meaningfully to team goals.
+• Build strong working relationships within the engineering and product teams.
+In 6–12 months:
+• Lead development of one or more important services with increasing autonomy.
+• Help improve system performance, scalability, and reliability.
+• Support and elevate engineering practices through mentorship, reviews, and process improvements.
+What you Bring
+• 5–7 years of professional software engineering experience.
+• Strong backend development experience with Java and Python.
+• Solid understanding of SQL, data modeling, and query optimization.
+• Working knowledge of AWS cloud architecture, services, and best practices.
+• Experience with modern databases (relational and NoSQL) such as DynamoDB, RDS, PostgreSQL, DocumentDB.
+• Familiarity with CI/CD pipelines, Docker, and container orchestration systems (ECS/EKS preferred).
+• Experience with monitoring/observability tools such as CloudWatch or Datadog.
+• Ability to produce clear technical documentation and participate in design discussions.
+• Experience mentoring and supporting other engineers.
+• Strong communication skills with the ability to collaborate across teams.
+• Comfort working in Agile environments with iterative delivery and shared ownership.
+• Ability to bring clarity to complex situations and drive work forward with teammates.
+Employee Benefits
+
+Best Egg offers many additional benefits for our employees, including (but not limited to):
+• Pre-tax and post-tax retirement savings plans with a competitive company matching program
+• Generous paid time-off plans including vacation, personal/sick time, paid short-term and long-term disability leaves, paid parental leave, and paid company holidays
+• Multiple health care plans to choose from, including dental and vision options
+• Flexible Spending Plans for Health Care, Dependent Care, and Health Reimbursement Accounts
+• Company-paid benefits such as life insurance, wellness platforms, employee assistance programs, and Health Advocate programs
+• Other great discounted benefits include identity theft protection, pet insurance, fitness center reimbursements, and many more!",https://remote.com/jobs/best-egg-c1dvd1x1/lead-software-engineer-ii-java-python-j1ct726c?utm_campaign=google_jobs_apply&utm_source=google_jobs_apply&utm_medium=organic,google_jobs,0.21055054664611816

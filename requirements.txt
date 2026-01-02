@@ -1,0 +1,7 @@
+PyYAML
+requests
+beautifulsoup4
+sentence-transformers
+numpy
+scikit-learn
+openai

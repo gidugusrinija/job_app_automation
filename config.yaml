@@ -1,0 +1,51 @@
+
+# Job Application Automation Bot Configuration
+
+# User Details
+# User Profile for Matching (No PII)
+# User Profile for Matching (No PII)
+profile_summary: "Software Engineer with 2.4+ years of experience in Python development, specializing in backend architecture, API design, and database
+optimization. Skilled in building scalable microservices and workflow systems using FastAPI, Redis, and PostgreSQL. Experienced in data
+processing and feature engineering using NumPy and Pandas. Focused on performance, reliability, and delivering robust, distributed
+backend solutions. Looking for new opportunities."
+years_of_experience: "2-3"
+skills:
+  - "Python"
+  - "FastAPI"
+  - "Machine Learning"
+  - "SQL"
+  - "Docker"
+
+
+# Job Preferences
+job_preferences:
+  roles:
+    - "Python Developer"
+    - "Software Engineer"
+    - "Senior Software Engineer"
+    - "Machine Learning Engineer"
+  locations:
+    - "Remote"
+    - "Hyderabad, India"
+    - "Bangalore, India"
+  experience_level: "Mid-Senior"
+
+# Search Settings
+search:
+  provider: "serpapi"
+  api_key: "" # Get from https://serpapi.com/
+  keywords:
+    - "python"
+    - "machine learning"
+    - "ai"
+    - "api development"
+    - "fastapi"
+  sites:
+    - "linkedin"
+    - "indeed"
+
+# AI Configuration (Optional)
+ai:
+  provider: "openai" # or "local"
+  api_key: "" # Leave empty if using local
+  model: "gpt-3.5-turbo" # or local model name
